@@ -41,10 +41,10 @@ The setup builds unsigned kernel modules. On UEFI machines, check `mokutil --sb-
    apt-cache showsrc --only-source "$source_pkg" | grep -Fx "Version: $source_version"
    ```
 
-3. Clone this fork and run its Mint setup. Keep the checkout for rollback. You can inspect the [kernel patch](cm749.patch), [setup](setup) and [build helper](rebuild) first.
+3. Clone the repository and run the Mint setup. Keep the checkout for rollback. You can inspect the [kernel patch](cm749.patch), [setup](setup) and [build helper](rebuild) first.
 
    ```sh
-   git clone https://github.com/ArsalanDotMe/bt-cm749-rs.git
+   git clone https://github.com/TutorFx/bt-cm749-rs.git
    cd bt-cm749-rs
    sudo ./mint-hwe/setup install
    ```
