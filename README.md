@@ -1,5 +1,11 @@
 # bt-cm749
 
+**Linux Mint 22.3 and an Xbox Wireless Controller?** For a UGREEN CM749
+(`33fa:0010`, revision `88.91`), this fork includes a dual-mode fix tested with
+encrypted Bluetooth LE pairing, button input and automatic reconnect. Start with
+the [Mint HWE installation and rollback guide](mint-hwe/README.md). The release
+installer below follows the upstream procedure.
+
 [![CI](https://github.com/TutorFx/bt-cm749-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/TutorFx/bt-cm749-rs/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/TutorFx/bt-cm749-rs)](https://github.com/TutorFx/bt-cm749-rs/releases/latest)
 
